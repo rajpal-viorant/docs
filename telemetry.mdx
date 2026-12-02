@@ -110,7 +110,7 @@ PostHog's browser library attaches coarse device and session metadata. Sentinel'
 | `$is_identified` | boolean | Whether this event is tied to your signed-in user id. |
 | `$process_person_profile` | boolean | Whether PostHog may attach this event to a person profile. |
 | `$insert_id` | string | A random id for this one event, so a duplicate can be dropped. |
-| `token` | string | The Sentinel project's public PostHog key. It is not a user secret. |
+| `token` | string | The token is the shared project's key. It is not a user secret. |
 | `$current_url` | string | The route template with the site origin. The scrubber sets this on every event. |
 | `$pathname` | string | The route template without the origin. The scrubber sets this on every event. |
 | `environment` | `"dev"` or `"prod"` | The Viorant environment this site is running in. Set on every event. |
